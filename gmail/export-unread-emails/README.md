@@ -1,6 +1,6 @@
-## Script
+## Script description
 
-* **Resumable Unread Exporter (`exportUnreadToSheet`)** — Exports unread Gmail threads (`Date`, `From`, `Subject`, `Labels`, `Thread ID`, `Link`) into the active Google Sheet in 50-thread batches. Saves progress in `PropertiesService` so it stops cleanly before Apps Script's 6-minute execution limit and resumes on re-run. Includes `resetUnreadExport()` to clear the saved cursor.
+**Resumable Unread Exporter (`exportUnreadToSheet`)** — Exports unread Gmail threads (`Date`, `From`, `Subject`, `Labels`, `Thread ID`, `Link`) into the active Google Sheet in 50-thread batches. Saves progress in `PropertiesService` so it stops cleanly before Apps Script's 6-minute execution limit and resumes on re-run. Includes `resetUnreadExport()` to clear the saved cursor.
 
 ## Importing & Running
 
