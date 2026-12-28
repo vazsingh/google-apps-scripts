@@ -10,8 +10,8 @@
  */
 
 const CONFIG = {
-  query: 'from:info@parentmail.co.uk',
-  labelName: "St Andrew's School",
+  query: 'from:info@emailaddhere.co.uk',
+  labelName: "label name here",
   searchPageSize: 100,
   labelChunkSize: 50,
   maxThreadsPerRun: 400,
